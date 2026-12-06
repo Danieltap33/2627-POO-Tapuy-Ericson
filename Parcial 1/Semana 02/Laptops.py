@@ -1,5 +1,5 @@
 class Laptop:
-    """Representa una computadora portátil."""
+    """Representa una computadora portátil y su información técnica."""
 
     def __init__(
         self,
@@ -17,17 +17,22 @@ class Laptop:
         self.almacenamiento_gb = almacenamiento_gb
         self.precio = precio
 
-    def obtener_informacion(self) -> str:
-        return (
-            f"Laptop: {self.marca} {self.modelo}\n"
-            f"Procesador: {self.procesador}\n"
-            f"RAM: {self.ram_gb} GB\n"
-            f"Almacenamiento: {self.almacenamiento_gb} GB\n"
-            f"Precio: ${self.precio:.2f}"
+    def mostrar_informacion(self) -> None:
+        print(
+            f"\nLaptop: {self.marca} {self.modelo}"
+            f"\nProcesador: {self.procesador}"
+            f"\nRAM: {self.ram_gb} GB"
+            f"\nAlmacenamiento: {self.almacenamiento_gb} GB"
+            f"\nPrecio: ${self.precio:.2f}"
         )
 
-    def mostrar_informacion(self) -> None:
-        print(self.obtener_informacion())
+    def aplicar_descuento(self, porcentaje: float) -> None:
+        descuento = self.precio * (porcentaje / 100)
+        self.precio -= descuento
+        print(
+            f"[{self.marca} {self.modelo}] Descuento del {porcentaje}% aplicado. "
+            f"Nuevo precio: ${self.precio:.2f}"
+        )
 
 
 if __name__ == "__main__":
@@ -54,3 +59,6 @@ if __name__ == "__main__":
     for laptop in laptops:
         laptop.mostrar_informacion()
         print("-" * 45)
+
+    laptops[0].aplicar_descuento(10)
+    laptops[0].mostrar_informacion()

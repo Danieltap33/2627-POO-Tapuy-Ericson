@@ -2,23 +2,16 @@
 
 ## Descripción
 
-Programa de Python que practica la programación orientada a objetos mediante la clase `Laptop`. El programa crea dos laptops y muestra la información de cada una.
+Programa de Python que practica la programación orientada a objetos mediante una clase `Laptop`. Crea dos objetos y muestra la información de cada equipo. También permite aplicar un descuento y actualizar el precio.
 
 ## Atributos
 
-Cada objeto `Laptop` contiene:
-
-- Marca
-- Modelo
-- Procesador
-- Memoria RAM en GB
-- Almacenamiento en GB
-- Precio
+Cada laptop contiene marca, modelo, procesador, memoria RAM en GB, almacenamiento en GB y precio.
 
 ## Métodos
 
-- `obtener_informacion()`: devuelve los datos de la laptop como texto.
-- `mostrar_informacion()`: imprime los datos en pantalla.
+- `mostrar_informacion()`: imprime los datos de la laptop.
+- `aplicar_descuento(porcentaje)`: aplica un descuento porcentual al precio.
 
 ## Ejecución
 
@@ -28,4 +21,4 @@ Desde esta carpeta, ejecuta:
 python Laptops.py
 ```
 
-El programa mostrará la información de una Acer Predator Helios Neo 16 y una Lenovo ThinkPad X1 Carbon.
+El programa muestra una Acer Predator Helios Neo 16 y una Lenovo ThinkPad X1 Carbon. Al final, aplica un descuento del 10 % a la Acer y muestra su nuevo precio.
