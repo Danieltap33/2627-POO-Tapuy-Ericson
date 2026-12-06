@@ -21,4 +21,4 @@ Desde esta carpeta, ejecuta:
 python Laptops.py
 ```
 
-El programa muestra una Acer Predator Helios Neo 16 y una Lenovo ThinkPad X1 Carbon. Al final, aplica un descuento del 10 % a la Acer y muestra su nuevo precio.
+El programa muestra una Acer Predator Helios Neo 16 y una Lenovo ThinkPad X1 Carbon. Al final, aplica un descuento del 10 % a cada laptop y muestra los nuevos precios.

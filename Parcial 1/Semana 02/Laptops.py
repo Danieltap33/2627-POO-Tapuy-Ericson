@@ -60,5 +60,8 @@ if __name__ == "__main__":
         laptop.mostrar_informacion()
         print("-" * 45)
 
-    laptops[0].aplicar_descuento(10)
-    laptops[0].mostrar_informacion()
+    print("\n=== PRECIOS CON DESCUENTO ===")
+    for laptop in laptops:
+        laptop.aplicar_descuento(10)
+        laptop.mostrar_informacion()
+        print("-" * 45)
